@@ -1,8 +1,8 @@
 {
   "name": "com.deucarian.command-routing.webgl-integration",
   "version": "0.1.7",
-  "displayName": "Deucarian Command Routing WebGL Integration",
-  "description": "Secure direct-page and iframe browser transport for Deucarian Command Routing.",
+  "displayName": "KernKit Command Routing WebGL Integration",
+  "description": "Secure direct-page and iframe browser transport for KernKit Command Routing.",
   "unity": "2021.3",
   "license": "MIT",
   "author": {
@@ -13,7 +13,7 @@
     "url": "git+https://github.com/Deucarian/Command-Routing-WebGL-Integration.git"
   },
   "keywords": [
-    "deucarian",
+    "kernkit", "kernkits",
     "commands",
     "webgl",
     "browser",
