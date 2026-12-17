@@ -1,6 +1,6 @@
 {
   "packageId": "com.deucarian.command-routing.webgl-integration",
-  "displayName": "Deucarian Command Routing WebGL Integration",
+  "displayName": "KernKit Command Routing WebGL Integration",
   "samplePolicy": "compiled-example",
   "operationalPackage": true,
   "ownedCapabilities": ["command-routing-webgl-transport"],
