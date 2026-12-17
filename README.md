@@ -1,4 +1,4 @@
-# Deucarian Command Routing WebGL Integration
+# KernKit Command Routing WebGL Integration
 
 `com.deucarian.command-routing.webgl-integration` implements
 `ICommandTransport` for Unity WebGL without introducing another command
@@ -6,7 +6,7 @@ protocol. Canonical Command Routing envelopes enter from either a directly
 embedded page or an iframe parent; encoded results return to the originating
 endpoint.
 
-Open **Deucarian Control Center > Communication > WebGL Command Transport** for the package workflow.
+Open **KernKits Control Center > Communication > WebGL Command Transport** for the package workflow.
 
 ## Security and lifecycle
 
